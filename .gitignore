@@ -1,0 +1,13 @@
+# 构建产物
+bin/
+obj/
+out/
+dist/
+build/
+*.exe
+*.pdb
+*.log
+
+# 本机运行配置（首次改动设置后生成）
+PulseMonitor.cfg
+*.cfg
